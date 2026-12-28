@@ -1,5 +1,5 @@
-:root{--bg:#F4F5F7;--surface:#FFFFFF;--soft:#E8EAEE;--ink:#1F2430;--muted:#5A6170;--line:#E1E4E9;--control:#7F8694;--accent:#3346C4;--onAccent:#FFFFFF;--verified:#0B6B53;--estimated:#7A4B00;--missing:#5A6170;--danger:#B3261E;--scrim:rgba(31,36,48,0.35);--glass:rgba(255,255,255,0.74);--glassStrong:rgba(246,247,250,0.88);--edge:rgba(255,255,255,0.75);--bubble:rgba(51,70,196,0.12);--shade:rgba(18,24,40,0.62)}
-@media (prefers-color-scheme:dark){:root{--bg:#111A2B;--surface:#1A2539;--soft:#26334B;--ink:#F0F4FB;--muted:#B3BFD3;--line:#2F3D58;--control:#8593AD;--accent:#A9C1FF;--onAccent:#111A2B;--verified:#8FE3C8;--estimated:#FFD08A;--missing:#B3BFD3;--danger:#FFB4AB;--scrim:rgba(0,0,0,0.5);--glass:rgba(26,37,57,0.74);--glassStrong:rgba(20,30,48,0.9);--edge:rgba(255,255,255,0.13);--bubble:rgba(169,193,255,0.18);--shade:rgba(0,0,0,0.68)}}
+:root{--bg:#FFF8EE;--surface:#FFFFFF;--soft:#FFEFD6;--ink:#2A1B3D;--muted:#655573;--line:#F0E0CA;--control:#8F7A86;--accent:#A63C00;--onAccent:#FFFFFF;--brand:#FF8F24;--onBrand:#2A1B3D;--sun:#FFCB2E;--onSun:#2A1B3D;--lilac:#E2D4FF;--onLilac:#2A1B3D;--lilacInk:#6A3FC0;--verified:#0B6B53;--estimated:#7A4B00;--missing:#655573;--danger:#B0163A;--scrim:rgba(42,27,61,0.42);--glass:rgba(255,253,249,0.74);--glassStrong:rgba(255,250,243,0.92);--edge:rgba(255,255,255,0.9);--sheen:rgba(255,190,90,0.12);--card:rgba(255,255,255,0.82);--glowA:#FFDC7A;--glowB:#FFC494;--glowC:#DCCBFF;--bubble:#FFCB2E;--shade:rgba(36,22,54,0.66);--lift:0 1px 2px rgba(92,48,10,0.05), 0 10px 26px rgba(92,48,10,0.08);--glow:inset 0 1px 0 rgba(255,255,255,0.55), 0 8px 20px rgba(226,104,0,0.28)}
+@media (prefers-color-scheme:dark){:root{--bg:#1A1226;--surface:#271C37;--soft:#382A4C;--ink:#FFF6EA;--muted:#CFC1DC;--line:#43345A;--control:#9A8AAE;--accent:#FFB465;--onAccent:#2A1B3D;--brand:#FF9C40;--onBrand:#2A1B3D;--sun:#FFD24D;--onSun:#2A1B3D;--lilac:#CDB8FF;--onLilac:#2A1B3D;--lilacInk:#D3C0FF;--verified:#8FE3C8;--estimated:#FFD79A;--missing:#CFC1DC;--danger:#FFB3BF;--scrim:rgba(8,4,16,0.6);--glass:rgba(42,30,60,0.76);--glassStrong:rgba(33,23,48,0.94);--edge:rgba(255,255,255,0.16);--sheen:rgba(205,184,255,0.06);--card:rgba(43,31,61,0.84);--glowA:#4A3320;--glowB:#54301F;--glowC:#3F2C66;--bubble:#FFD24D;--shade:rgba(8,4,16,0.72);--lift:0 1px 2px rgba(0,0,0,0.3);--glow:inset 0 1px 0 rgba(255,255,255,0.4)}}
 *{box-sizing:border-box}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
 main{max-width:560px;margin:0 auto;padding:24px 16px 48px;display:grid;gap:14px}
@@ -26,3 +26,7 @@ button{font:inherit;font-weight:600;min-height:48px;padding:0 18px;border:0;bord
 button.soft{background:var(--soft);color:var(--accent)}
 button:disabled{opacity:.5;cursor:default}
 :focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.plan{position:relative;padding:0 12px 10px;font-size:14px}
+.plan p{margin:4px 0}
+.plan ol,.plan ul{margin:6px 0;padding-left:20px;display:grid;gap:6px}
+.plan li small{display:block;color:var(--muted);font-size:13px}
